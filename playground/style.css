@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #1b2d25;
+  background: #f6f3ea;
+  font-synthesis: none;
+  --ink: #1b2d25;
+  --muted: #526159;
+  --green: #28523d;
+  --paper: #fdfbf5;
+  --border: #dbddd3;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --serif: Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #ae5a40; outline-offset: 3px; }
+.shell { width: min(1080px, calc(100% - 4rem)); margin-inline: auto; }
+
+.masthead { border-bottom: 1px solid #dddcd0; }
+.masthead-inner { min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; font-size: 1.1rem; font-weight: 700; letter-spacing: -.025em; }
+.wordmark {
+  display: inline-grid; place-items: center; width: 2.15rem; height: 2.15rem; margin-right: .65rem;
+  background: var(--green); color: #fffaf0; border-radius: .5rem; font: italic bold 1.25rem var(--serif);
+}
+.brand-js { color: var(--muted); font-weight: 500; }
+.source { font: 700 .8rem var(--mono); }
+.source span { padding-left: .2rem; }
+.source:hover { text-decoration: underline; }
+
+.intro { padding: 3.2rem 0 2.5rem; }
+.eyebrow, .panel-kicker, .examples h3 { font: 700 .73rem var(--mono); letter-spacing: .1em; }
+.eyebrow { display: flex; align-items: center; gap: .7rem; color: var(--green); }
+.eyebrow span { width: 1.9rem; height: 3px; background: #ba553e; }
+h1, h2 { font: 400 clamp(2.8rem, 7vw, 5rem)/1.03 var(--serif); letter-spacing: -.055em; margin: .75rem 0; }
+h1 em { color: var(--green); }
+.intro p { color: var(--muted); max-width: 60ch; font-size: 1.04rem; line-height: 1.6; margin: 0; }
+
+.workbench { background: var(--paper); border: 1px solid var(--border); border-radius: 1.1rem; box-shadow: 0 14px 36px #2030250a; }
+.topics { display: flex; flex-wrap: wrap; gap: .4rem; padding: .75rem; border-bottom: 1px solid var(--border); }
+.topics button, .presets button {
+  border: 1px solid transparent; background: transparent; color: var(--green);
+  border-radius: 2rem; padding: .48rem .85rem; font-weight: 650; font-size: .88rem;
+}
+.topics button:hover, .presets button:hover { background: #e6eee0; }
+.topics [aria-pressed="true"] { background: var(--green); color: white; }
+.topics [aria-pressed="true"]:hover { background: #1f4131; }
+.workspace { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.25rem; padding: 1.25rem; }
+.editor, .result { min-width: 0; padding: 1.35rem; }
+.panel-kicker { color: var(--green); }
+h2 { font-size: 2.2rem; margin: .55rem 0 .4rem; }
+.editor p { color: var(--muted); margin: 0 0 1.25rem; font-size: .93rem; line-height: 1.55; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+.field { display: grid; gap: .4rem; min-width: 0; }
+.field[hidden] { display: none; }
+.field.wide { grid-column: 1 / -1; }
+.field > span { color: var(--ink); font-size: .8rem; font-weight: 650; }
+.field input, .field select {
+  min-width: 0; width: 100%; min-height: 42px; padding: .5rem .65rem;
+  color: var(--ink); background: white; border: 1px solid #c7cec3; border-radius: .55rem;
+}
+.examples { margin-top: 1.45rem; }
+.examples h3 { margin: 0 0 .55rem; color: var(--muted); }
+.presets { display: flex; flex-wrap: wrap; gap: .38rem; }
+.presets button { background: #eef2e9; border-color: #e1e9da; font-size: .78rem; }
+.presets [aria-pressed="true"] { border-color: #679175; background: #e1ebdc; }
+.result {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;
+  min-height: 300px; padding: 1.55rem; background: #204331; color: #fffbeb; border-radius: .8rem;
+}
+.result .panel-kicker { color: #cbdfc1; }
+.result output { display: block; color: #fffbeb; font: 400 clamp(2.1rem, 4.2vw, 3.75rem)/1.03 var(--serif); letter-spacing: -.04em; overflow-wrap: anywhere; }
+.result output[data-error] { font: 400 1rem/1.5 system-ui, sans-serif; }
+.code-area { border-top: 1px solid #6a8874; padding-top: .85rem; }
+.code-area code { display: block; margin-top: .45rem; color: #f1f1df; font: .78rem/1.65 var(--mono); overflow-wrap: anywhere; }
+.footer { padding-block: 1.5rem 2rem; display: flex; justify-content: space-between; gap: .75rem; color: var(--muted); font-size: .8rem; }
+
+@media (max-width: 740px) {
+  .shell { width: calc(100% - 2rem); }
+  .intro { padding: 2.5rem 0 1.8rem; }
+  .workspace { grid-template-columns: minmax(0,1fr); gap: .3rem; padding: .8rem; }
+  .editor { padding: .8rem .35rem; }
+  .result { min-height: 230px; }
+}
+
+@media (max-width: 400px) {
+  .footer { flex-direction: column; }
+}

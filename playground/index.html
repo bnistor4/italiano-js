@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prova dal vivo le funzioni di italiano-js per articoli, plurali, numeri e date.">
+    <meta name="theme-color" content="#f6f3ea">
+    <title>Playground · italiano-js</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="shell masthead-inner">
+        <a class="brand" href="./"><span class="wordmark" aria-hidden="true">it.</span> italiano<span class="brand-js">-js</span></a>
+        <a class="source" href="https://github.com/bnistor4/italiano-js">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow"><span aria-hidden="true"></span> PLAYGROUND INTERATTIVO</div>
+        <h1 id="page-title">L’italiano, in <em>pratica.</em></h1>
+        <p>Articoli, plurali, numeri e date: prova le funzioni di italiano-js. Scegli un esempio o scrivi il tuo e guarda il risultato in tempo reale.</p>
+      </section>
+      <section class="workbench" aria-label="Prova la libreria">
+        <nav class="topics" aria-label="Categorie"></nav>
+        <div class="workspace">
+          <section class="editor" aria-labelledby="topic-title">
+            <div class="panel-kicker">01 / INPUT</div>
+            <h2 id="topic-title"></h2>
+            <p id="topic-description"></p>
+            <form class="fields"></form>
+            <div class="examples">
+              <h3>PROVA UN ESEMPIO</h3>
+              <div class="presets"></div>
+            </div>
+          </section>
+          <section class="result" aria-labelledby="result-title">
+            <div class="panel-kicker" id="result-title">02 / RISULTATO</div>
+            <output id="result-value" aria-live="polite"></output>
+            <div class="code-area">
+              <div class="panel-kicker">JAVASCRIPT</div>
+              <code id="result-code"></code>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="shell footer"><span>italiano-js <span aria-hidden="true">·</span> Micro-libreria TypeScript</span><span>Zero dipendenze a runtime</span></footer>
+  </body>
+</html>
